@@ -1,0 +1,8 @@
+# Optional: starts a local MongoDB so you don't have to install it. Run: docker compose up -d
+services:
+  mongo:
+    image: mongo:7
+    ports: ["27017:27017"]
+    volumes: ["mongo-data:/data/db"]
+volumes:
+  mongo-data:
